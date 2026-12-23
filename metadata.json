@@ -1,0 +1,6 @@
+{
+  "name": "HireWise AI",
+  "description": "Intelligent candidate screening and recruitment automation platform with structured PDF/DOCX resume parsing, multi-step AI matching agents, explainable rubrics, bias checks, and human-reviewed shortlisting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
