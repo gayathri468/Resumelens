@@ -6,7 +6,7 @@ HireWise AI is a full-stack web application that streamlines initial recruitment
 
 ## Live Application
 
-- **Working Frontend URL:** [https://ais-pre-twox27gujfc67kndthq5yw-1040342878123.asia-northeast1.run.app](https://ais-pre-twox27gujfc67kndthq5yw-1040342878123.asia-northeast1.run.app)
+- **Working Frontend URL:**https://hirewise-ai-7783.ai.studio/
 
 > **Note:** Sign in with Google to access your private workspace, upload resumes, create job roles, or load the built-in sample dataset from the **Overview** screen.
 
